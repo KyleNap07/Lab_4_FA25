@@ -3,7 +3,7 @@ Kyle Npaier
 Computer Science FA25
 10/28/2025
 Lab 4 Tempature output
-Description
+Create a bar gra[h that displays hourly tempatures from a file
 ************************/
 
 #include <iostream>
